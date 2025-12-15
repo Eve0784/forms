@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <form id="my-form" onsubmit="formSubmit(event)">
+        <div>
+            <label for="name"> Inserire il nome</label>
+            <input type="text" name="name" id="name">
+        </div>
+         <div>
+            <label for="surname"> Inserire il cognome</label>
+            <input type="text" name="surname" id="surname">
+        </div>
+         <div>
+            <label for="yob"> Inserire l'anno di nascita</label>
+            <input type="number" name="yob" id="yob">
+        </div>
+         <div>
+            <label for="gender"> Inserire il genere</label>
+            <select name="gender" id="gender">
+                <option value="n/a">Non definito</option>
+                <option value="male">Maschio</option>
+                <option value="female">Femmina</option>
+            </select>
+        </div>
+        <button type="submit">Invia</button>
+
+        
+        <!-- <input type="text" name="" id="">
+        <input type="number" name="" id="">
+        <input type="email" name="" id="">
+        <input type="checkbox" name="" id="">
+        <input type="datetime-local" name="" id="">
+        <input type="color" name="" id="">
+        <input type="file" name="" id="">
+        <textarea name="" id=""></textarea>
+        <select name="" id="">
+            <option value="">prima scelta</option>
+            <option value="">seconda scelta</option>
+            <option value="">terza scelta</option>
+        </select>
+        <button type="submit">Schiaccia!</button> -->
+    </form>
+    
+</body>
+<script src="./app.js"></script>
+
+</html>
+
+<!--   get -------  lettura ------------------------- get all / get id
+       delete ----  cancellazione ------------------- delete id
+       put -------- replace/ update completo -------- put + id + dati
+       patch ------ correzione/update parziale  ----- patch + id + dati
+-->
