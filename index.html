@@ -10,19 +10,20 @@
     <form id="my-form" onsubmit="formSubmit(event)">
         <div>
             <label for="name"> Inserire il nome</label>
-            <input type="text" name="name" id="name">
+            <input type="text" name="name" id="name" required minlength="3">
         </div>
          <div>
             <label for="surname"> Inserire il cognome</label>
-            <input type="text" name="surname" id="surname">
+            <input type="text" name="surname" id="surname" minlength="3">
         </div>
          <div>
             <label for="yob"> Inserire l'anno di nascita</label>
-            <input type="number" name="yob" id="yob">
+            <input type="number" name="yob" id="yob" >
         </div>
          <div>
             <label for="gender"> Inserire il genere</label>
-            <select name="gender" id="gender">
+            <select name="gender" id="gender" required>
+                <option value="">seleziona una opzione</option>
                 <option value="n/a">Non definito</option>
                 <option value="male">Maschio</option>
                 <option value="female">Femmina</option>
@@ -46,11 +47,29 @@
         </select>
         <button type="submit">Schiaccia!</button> -->
     </form>
+    <h2>Trova il tuo Pokemon</h2>
+
+    <form id="pokeform" onsubmit="getPokemon(event)">
+        <!-- <div> -->
+            <!-- <label for="search-string">Inserisce il nome del Pokemon</label> -->
+            <input 
+            type="text" 
+            name="search-string" 
+            id="search-string" 
+            placeholder="Nome del pokemon"
+            required
+            minlength="3">
+        <!-- </div>  -->
+        <button type="submit">Cerca</button>
+    </form>
+    <div id="pokemon-container">
+    </div>
     
 </body>
 <script src="./app.js"></script>
 
 </html>
+
 
 <!--   get -------  lettura ------------------------- get all / get id
        delete ----  cancellazione ------------------- delete id
